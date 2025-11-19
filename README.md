@@ -77,3 +77,14 @@ make bin/ssb/q11
 ./bin/ssb/q11
 ```
 
+Triton Implementations
+----------------------
+
+If you prefer to experiment with Python + Triton versions of the hash
+join microbenchmark and the SSB Q1.1 aggregation, check
+`python/triton_ops/README.md`. The Triton kernels reuse the same data
+layout assumptions as the CUDA code so you can swap them into existing
+benchmark harnesses or run them directly via
+`python -m triton_ops.run_triton_ops ...` (after setting
+`PYTHONPATH=python`).
+

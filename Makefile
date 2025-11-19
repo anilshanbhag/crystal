@@ -32,7 +32,7 @@ $(BIN)/%: $(OBJ)/%.o
 
 setup:
 	if [ ! -d "cub"  ]; then \
-    wget https://github.com/NVlabs/cub/archive/1.6.4.zip; \
+    wget https://ghfast.top/https://github.com/NVlabs/cub/archive/1.6.4.zip; \
     unzip 1.6.4.zip; \
     mv cub-1.6.4 cub; \
     rm 1.6.4.zip; \
